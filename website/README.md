@@ -13,7 +13,8 @@ To preview it locally:
 python -m http.server 8000 --directory website/dist
 ```
 
-Open http://localhost:8000. The prompt-file preview runs in the browser.
+Open http://localhost:8000. The prompt-file preview runs in the browser. The
+example preview and download both use `dist/assets/example-prompts.txt`.
 Change the Chrome Web Store link or support address in
 `dist/site-config.js`. The button in `dist/index.html` also contains a
 fallback link for visitors without JavaScript.

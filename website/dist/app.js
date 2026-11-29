@@ -1,11 +1,7 @@
 (() => {
   'use strict';
   const $ = id => document.getElementById(id);
-  const example = [
-    'Write a short headline for a handmade ceramic mug.',
-    'Write an Instagram caption for the same mug.',
-    'List three benefits of a ceramic coffee mug.'
-  ];
+  let previewRevision = 0;
   const menu = $('menu-toggle');
   const nav = $('main-nav');
   const setMenu = open => {
@@ -45,19 +41,42 @@
   function showPrompts(prompts, message) {
     const list = $('preview-list');
     list.replaceChildren();
-    for (const prompt of prompts.slice(0, 20)) {
+    let shortened = false;
+    for (const prompt of prompts.slice(0, 50)) {
       const item = document.createElement('li');
-      item.textContent = prompt;
+      if (prompt.length > 200) {
+        item.textContent = prompt.slice(0, 197) + '…';
+        shortened = true;
+      } else {
+        item.textContent = prompt;
+      }
       list.append(item);
     }
     $('preview-count').textContent = prompts.length + (prompts.length === 1 ? ' prompt' : ' prompts');
-    $('preview-status').textContent = message + (prompts.length > 20 ? ' Showing the first 20.' : '');
+    $('preview-status').textContent = message + (prompts.length > 50 ? ' Showing the first 50.' : '') +
+      (shortened ? ' Long prompts are shortened in this preview.' : '');
     $('preview-status').classList.remove('error');
   }
-  $('preview-example').addEventListener('click', () => showPrompts(example, 'Example file loaded. Choose your own file to preview it.'));
+  async function loadExample() {
+    const revision = ++previewRevision;
+    try {
+      const response = await fetch('assets/example-prompts.txt', {cache: 'no-store'});
+      if (!response.ok) throw Error('Could not load the example file.');
+      const raw = await response.text();
+      const prompts = raw.replace(/^\uFEFF/, '').split(/\r?\n/).map(value => value.trim()).filter(Boolean);
+      if (!prompts.length) throw Error('The example file contains no prompts.');
+      if (revision === previewRevision) showPrompts(prompts, 'Example file loaded. Choose your own file to preview it.');
+    } catch (error) {
+      if (revision !== previewRevision) return;
+      $('preview-status').textContent = error.message || 'Could not load the example file.';
+      $('preview-status').classList.add('error');
+    }
+  }
+  $('preview-example').addEventListener('click', loadExample);
   $('preview-file').addEventListener('change', async event => {
     const input = event.currentTarget, file = input.files[0];
     if (!file) return;
+    const revision = ++previewRevision;
     try {
       if (!/\.(txt|csv)$/i.test(file.name)) throw Error('Choose a TXT or CSV file.');
       if (file.size > 5 * 1024 * 1024) throw Error('Choose a TXT or CSV file under 5 MB.');
@@ -65,12 +84,14 @@
       const prompts = /\.csv$/i.test(file.name) ? parseCSV(raw) : raw.split(/\r?\n/).map(value => value.trim()).filter(Boolean);
       if (!prompts.length) throw Error('The file contains no prompts.');
       if (prompts.length > 2000) throw Error('The extension supports up to 2,000 prompts in a queue.');
-      showPrompts(prompts, 'Previewed ' + prompts.length + (prompts.length === 1 ? ' prompt' : ' prompts') + ' from one file.');
+      if (revision === previewRevision) showPrompts(prompts, 'Previewed ' + prompts.length + (prompts.length === 1 ? ' prompt' : ' prompts') + ' from one file.');
     } catch (error) {
+      if (revision !== previewRevision) return;
       $('preview-status').textContent = error.message || 'Could not read this file.';
       $('preview-status').classList.add('error');
     } finally { input.value = ''; }
   });
+  loadExample();
 
   const config = window.PROMPTQUEUE_CONFIG || {};
   function safeURL(value, storeOnly = false) {
