@@ -1,13 +1,13 @@
 {
   "manifest_version": 3,
   "minimum_chrome_version": "120",
-  "name": "PromptQueue AI",
+  "name": "BulkPromptQueue AI",
   "version": "3.1.6",
   "description": "Run sequential prompt queues on connected AI platforms, review results, and export responses and generation logs.",
   "permissions": ["storage", "unlimitedStorage", "sidePanel", "scripting", "alarms", "downloads", "debugger"],
   "optional_host_permissions": ["https://*/*"],
   "icons": {"16":"icons/promptqueue-16.png","32":"icons/promptqueue-32.png","48":"icons/promptqueue-48.png","128":"icons/promptqueue-128.png"},
-  "action": {"default_title": "Open PromptQueue AI", "default_icon":{"16":"icons/promptqueue-16.png","32":"icons/promptqueue-32.png"}},
+  "action": {"default_title": "Open BulkPromptQueue AI", "default_icon":{"16":"icons/promptqueue-16.png","32":"icons/promptqueue-32.png"}},
   "side_panel": {"default_path": "panel.html"},
   "background": {"service_worker": "worker.js"}
 }

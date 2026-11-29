@@ -54,7 +54,7 @@ def main():
             expect(page.locator('#exportJson')).to_be_disabled()
             expect(page.locator('#exportTxt')).to_be_disabled()
             defaults={'platform':'flow','url':'https://flow.google.com/','mode':'web','prompts':'','file':'','secret':'',
-                'delay':'5','retries':'2','timeout':'600','folder':'PromptQueue AI','refs':'','flowMode':'',
+                'delay':'5','retries':'2','timeout':'600','folder':'BulkPromptQueue AI','refs':'','flowMode':'',
                 'videoType':'','outputs':'','aspect':'','duration':'','flowModel':'','model':''}
             for key,value in defaults.items():expect(page.locator('#'+key)).to_have_value(value)
             for key in ['authorized','enter','downloads','consistency']:expect(page.locator('#'+key)).not_to_be_checked()

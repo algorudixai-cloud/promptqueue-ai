@@ -1,6 +1,6 @@
-# PromptQueue AI data handling
+# BulkPromptQueue AI data handling
 
-PromptQueue AI (previously Prompt Desk) saves prompt queues, replies, connected chat/project URLs, reference names, media links, settings, execution timestamps, errors and history in chrome.storage.local on the user's computer. Storage access is restricted to trusted extension contexts. The extension sends prompts to the connected provider when the user starts the queue.
+BulkPromptQueue AI (previously Prompt Desk) saves prompt queues, replies, connected chat/project URLs, reference names, media links, settings, execution timestamps, errors and history in chrome.storage.local on the user's computer. Storage access is restricted to trusted extension contexts. The extension sends prompts to the connected provider when the user starts the queue.
 
 Browser mode reads the configured composer and response containers in the explicitly connected tab. Site access is requested for the selected HTTPS origin. It uses DOM interaction and does not collect passwords, cookies or authentication tokens. Website authentication remains with the website.
 

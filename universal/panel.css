@@ -100,3 +100,5 @@ pre { white-space: pre-wrap; font: inherit; }
 #items > li[data-status="pending"] { --status-color: #9a4d0a; --status-bg: #fff1c2; }
 #items > li:is([data-status="preparing"], [data-status="submitting"], [data-status="waiting"]) { --status-color: #1d4ed8; --status-bg: #dbeafe; }
 #items > li:is([data-status="failed"], [data-status="review"], [data-status="skipped"]) > small { color: var(--status-color); }
+
+@media (max-width: 360px) { .brand-copy h1 { font-size: 16px; } }

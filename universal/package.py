@@ -10,7 +10,7 @@ DIST.mkdir(exist_ok=True)
 runtime = [p for p in ROOT.iterdir() if p.suffix in ('.js', '.css', '.html') or p.name == 'manifest.json']
 runtime += list((ROOT / 'flow').glob('*.js')) + list((ROOT / 'icons').glob('promptqueue-*')) + [ROOT / 'icons' / 'promptqueue.svg']
 manifest = json.loads((ROOT / 'manifest.json').read_text('utf8'))
-prefix = 'promptqueue-ai-' + manifest['version']
+prefix = 'bulkpromptqueue-ai-' + manifest['version']
 def write_zip(path, files):
     with ZipFile(path, 'w', ZIP_DEFLATED) as z:
         for f in sorted(files):

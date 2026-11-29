@@ -4,9 +4,11 @@ Current runtime is 3.1.6. Branding, status-color, full reset, import/display and
 
 The automated checks use local provider-interface fixtures. They execute the installed MV3 extension, its service worker, content adapters and Chrome APIs. Signed-in platform acceptance remains pending. The browser-access host and native desktop pipe were unavailable when last checked during the 3.1.0 repair.
 
-## PromptQueue AI branding in 3.1.6
+## BulkPromptQueue AI branding in 3.1.6
 
 The panel, Chrome manifest name, action title, vector mark and all four PNG icon sizes use the new brand. The exact release ZIP loads at 320- and 400-pixel widths without horizontal overflow, the logo displays, and six representative queue statuses retain their assigned colors. Screenshots are in tests/brand-empty-400.png, tests/brand-queue-400.png and tests/brand-320.png. An installed Chromium upgrade from 3.1.5 to 3.1.6 in the same folder preserved the extension ID, saved prompts, queue, history and custom folder/delay settings. The package smoke, import, reset and browser fixture checks run against the new name. These local tests do not establish live provider acceptance.
+
+The BulkPromptQueue AI rename also has an installed-package migration check: the old default download folder is renamed while saved multiline CSV drafts, queue records and custom folders remain intact.
 
 ## Status colors in 3.1.5
 

@@ -1,0 +1,50 @@
+BULKPROMPTQUEUE AI - PROMOTIONAL VIDEO PROMPT
+
+Create a professional, 16:9, 1080p promotional walkthrough for BulkPromptQueue AI version 3.1.6. Target length: approximately 1 minute 50 seconds. Use the supplied BulkPromptQueue AI logo exactly as provided: a purple rounded square with white queue bars and a mint arrow. Use charcoal, purple, mint and clean white. Use restrained motion, subtle zooms, smooth fades, readable typography, and an upbeat instrumental bed beneath a clear English voiceover. Keep the interface large enough to read.
+
+The video should show the real BulkPromptQueue AI extension interface. Use a screen recording of an example queue with three prompts for a handmade ceramic mug. If the AI provider responses are simulated, clearly label the example as simulated on screen and in the narration. Do not invent a Chrome Web Store URL, publication status, endorsement, free unlimited access, or guaranteed results. Do not show real account credentials or private user data.
+
+SCENE GUIDE
+
+00:00:00,000 - 00:00:09,000 | A CLEARER WAY TO CREATE
+Visual: Ideas in. Momentum out. Meet BulkPromptQueue AI. Give your ideas a clearer way to move.
+Narration: Meet BulkPromptQueue AI. Give your ideas a clearer way to move.
+
+00:00:09,000 - 00:00:20,000 | ONE WORKSPACE
+Visual: Your AI tools. One clear queue. Google Flow, ChatGPT, Claude, Gemini and compatible sites.
+Narration: Work with Google Flow, ChatGPT, Claude, Gemini, and other compatible AI sites, from one familiar queue.
+
+00:00:20,000 - 00:00:32,000 | STEP 01  /  CONNECT
+Visual: Start with the right conversation. Select a platform, paste the complete chat or project URL, then connect.
+Narration: Open your chat or Flow project. Copy its full address, choose the platform, and click Connect.
+
+00:00:32,000 - 00:00:44,000 | STEP 02  /  ADD PROMPTS
+Visual: Bring all your ideas together. Type one prompt per line, or import a TXT or CSV file.
+Narration: Type one prompt per line, or import a text or CSV file. Here are three ideas for a handmade ceramic mug.
+
+00:00:44,000 - 00:01:01,000 | STEP 03  /  START THE QUEUE
+Visual: One prompt. Then the next. The queue waits for each response before moving on.
+Narration: Click Start queue. The extension submits the first prompt and waits for its response before continuing. This demonstration uses simulated provider responses.
+
+00:01:01,000 - 00:01:14,000 | STEP 04  /  FOLLOW PROGRESS
+Visual: Stay in control of every step. See pending, processing and completed items. Pause or resume when needed.
+Narration: Follow every item as it moves from pending, to processing, to completed. Pause and resume when you need to.
+
+00:01:14,000 - 00:01:26,000 | SET YOUR PACE
+Visual: A queue that works your way. Adjust delays, retries and supported downloads.
+Narration: Set a delay, retry limit, and optional downloads. Google Flow also offers settings for references and generation.
+
+00:01:26,000 - 00:01:38,000 | HISTORY AND EXPORT
+Visual: Keep the work you create. Export text responses and execution logs from your queue history.
+Narration: Open History and Export to save text responses and execution logs. Media downloads depend on your provider and access.
+
+00:01:38,000 - 00:01:50,375 | GET STARTED
+Visual: Ready when you are. Connect your AI. Add your prompts. Start your queue.
+Narration: Explore BulkPromptQueue AI, connect your AI, add your prompts, and press Start. Queue. Execute. Automate.
+
+EXAMPLE PROMPTS
+1. Write a short headline for a handmade ceramic mug.
+2. Write an Instagram caption for the same mug.
+3. List three benefits of a ceramic coffee mug.
+
+Show the connection URL, imported prompts, Start queue, one completed item, one processing item, one pending item, pause/resume, and History & export. Explain that one prompt is submitted at a time and that platform access, permissions and usage limits apply. Close with: Connect your AI. Add your prompts. Start your queue.

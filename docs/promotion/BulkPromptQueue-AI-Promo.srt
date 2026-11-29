@@ -1,0 +1,82 @@
+1
+00:00:00,650 --> 00:00:04,919
+Meet BulkPromptQueue AI. Give your ideas a
+clearer way to move.
+
+2
+00:00:09,650 --> 00:00:15,678
+Work with Google Flow, ChatGPT, Claude,
+Gemini, and other compatible AI sites,
+
+3
+00:00:15,678 --> 00:00:17,533
+from one familiar queue.
+
+4
+00:00:20,650 --> 00:00:27,300
+Open your chat or Flow project. Copy its
+full address, choose the platform, and
+
+5
+00:00:27,300 --> 00:00:28,478
+click Connect.
+
+6
+00:00:32,650 --> 00:00:38,919
+Put several prompts in one text or CSV
+file, one prompt per line. Import it once,
+
+7
+00:00:38,919 --> 00:00:42,093
+and the whole list appears in your queue.
+
+8
+00:00:44,650 --> 00:00:50,012
+Click Start queue. The extension submits
+the first prompt and waits for its
+
+9
+00:00:50,012 --> 00:00:55,017
+response before continuing. This
+demonstration uses simulated provider
+
+10
+00:00:55,017 --> 00:00:55,732
+responses.
+
+11
+00:01:01,650 --> 00:01:07,076
+Follow every item as it moves from
+pending, to processing, to completed.
+
+12
+00:01:07,076 --> 00:01:09,638
+Pause and resume when you need to.
+
+13
+00:01:14,650 --> 00:01:19,945
+Set a delay, retry limit, and optional
+downloads. Google Flow also offers
+
+14
+00:01:19,945 --> 00:01:22,773
+settings for references and generation.
+
+15
+00:01:26,650 --> 00:01:32,061
+Open History and Export to save text
+responses and execution logs. Media
+
+16
+00:01:32,061 --> 00:01:35,443
+downloads depend on your provider and
+access.
+
+17
+00:01:38,650 --> 00:01:46,898
+Explore BulkPromptQueue AI, connect your
+AI, add your prompts, and press Start.
+
+18
+00:01:46,898 --> 00:01:49,508
+Queue. Execute. Automate.

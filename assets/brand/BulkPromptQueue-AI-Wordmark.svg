@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 144" role="img" aria-labelledby="title">
+  <title id="title">BulkPromptQueue AI — Queue. Execute. Automate.</title>
+  <rect x="8" y="8" width="128" height="128" rx="25" fill="#625bfa"/>
+  <g transform="translate(8 8) scale(1.454545)">
+    <rect x="19" y="21" width="31" height="10" rx="3" fill="#fff"/>
+    <rect x="19" y="37" width="31" height="10" rx="3" fill="#dedcff"/>
+    <rect x="19" y="54" width="31" height="10" rx="3" fill="#b8b5ff"/>
+    <path d="M55 30 69 44 55 58" fill="none" stroke="#66f5cf" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="164" y="68" fill="#1d1d2b" font-family="Segoe UI,Arial,sans-serif" font-size="42" font-weight="700">BulkPromptQueue AI</text>
+  <text x="166" y="105" fill="#686a79" font-family="Segoe UI,Arial,sans-serif" font-size="22">Queue. Execute. Automate.</text>
+</svg>

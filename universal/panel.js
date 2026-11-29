@@ -19,7 +19,7 @@ diagnostics.onclick=async()=>{
     notice('');
     const r=await message('DESK_DIAGNOSTICS');
     const url=URL.createObjectURL(new Blob([JSON.stringify(r.diagnostics,null,2)],{type:'application/json'}));
-    try{await chrome.downloads.download({url,filename:'PromptQueue AI/diagnostics-'+chrome.runtime.getManifest().version+'.json',saveAs:false,conflictAction:'uniquify'});}
+    try{await chrome.downloads.download({url,filename:'BulkPromptQueue AI/diagnostics-'+chrome.runtime.getManifest().version+'.json',saveAs:false,conflictAction:'uniquify'});}
     finally{setTimeout(()=>URL.revokeObjectURL(url),30000);}
     notice('Diagnostics downloaded. The report contains control counts and media-loading state. Prompts and response text are excluded.');
   }catch(error){notice(error.message);}
@@ -196,14 +196,17 @@ async function exportRun(json){
   const id=$('history').value,q=id==='current'?queue:(await local.get('run:'+id))['run:'+id];
   const content=json?JSON.stringify(q,null,2):q.items.map(i=>['# '+i.ordinal+' · '+i.status,i.text,i.response||'',...i.outputs.map(o=>o.url),i.error||''].filter(Boolean).join('\n\n')).join('\n\n────────\n\n');
   const url=URL.createObjectURL(new Blob([content],{type:json?'application/json':'text/plain;charset=utf-8'}));
-  try{await chrome.downloads.download({url,filename:'PromptQueue AI/'+q.id+(json?'.json':'.txt'),saveAs:false,conflictAction:'uniquify'});}finally{setTimeout(()=>URL.revokeObjectURL(url),30000);}
+  try{await chrome.downloads.download({url,filename:'BulkPromptQueue AI/'+q.id+(json?'.json':'.txt'),saveAs:false,conflictAction:'uniquify'});}finally{setTimeout(()=>URL.revokeObjectURL(url),30000);}
 }
 action('exportTxt',()=>exportRun(false));action('exportJson',()=>exportRun(true));
 async function init(){
-  const epoch=resetEpoch,draft=(await local.get('deskDraft')).deskDraft||defaultDraft;
+  const epoch=resetEpoch,saved=(await local.get('deskDraft')).deskDraft;
   if(epoch!==resetEpoch)return;
+  const migrateFolder=saved?.folder==='PromptQueue AI';
+  const draft=migrateFolder?{...saved,folder:defaultDraft.folder}:(saved||defaultDraft);
   applyDraft(draft);
   promptFormat=draft.promptFormat==='csv'?'csv':'lines';
+  if(migrateFolder)await persist();
   if(draft.imported?.length){showPrompts([...draft.imported,...prompts()]);await persist();}
   await refresh();
   chrome.storage.onChanged.addListener((changes,area)=>{if(area==='local' && ['deskRun','deskConnection','deskHistory'].some(k=>changes[k]))refresh().catch(e=>notice(e.message));});

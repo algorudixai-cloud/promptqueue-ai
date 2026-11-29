@@ -1,6 +1,6 @@
-# PromptQueue AI
+# BulkPromptQueue AI
 
-PromptQueue AI is a Chrome extension for running prompts in a queue. You can
+BulkPromptQueue AI is a Chrome extension for running prompts in a queue. You can
 paste prompts or import them from a file, connect a supported AI site, and
 follow each item as it is processed. The extension also supports saved queues,
 response exports, and downloads where the connected site makes media available.
@@ -16,8 +16,8 @@ that public release.
 - [Chrome Web Store listing](https://chromewebstore.google.com/detail/flow-batch-studio/ghflheicilkbiifaidnfcpiijdmgfekd)
 - [Privacy policy](https://algorudixai-cloud.github.io/flow-batch-studio-privacy/)
 - Support: algorudixai@gmail.com
-- [Version 3.1.6 user manual](docs/PromptQueue-AI-User-Manual-3.1.6.pdf)
-- [Promotional video](website/dist/assets/promptqueue-promo.mp4)
+- [Version 3.1.6 user manual](docs/BulkPromptQueue-AI-User-Manual-3.1.6.pdf)
+- [Promotional video](website/dist/assets/bulkpromptqueue-promo.mp4)
 
 The user manual and promotional video describe version 3.1.6. The video uses
 simulated AI responses.

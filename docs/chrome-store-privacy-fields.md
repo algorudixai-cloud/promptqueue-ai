@@ -1,6 +1,6 @@
-# PromptQueue AI 3.1.6 — Chrome Web Store privacy fields
+# BulkPromptQueue AI 3.1.6 — Chrome Web Store privacy fields
 
-These drafts are based on the local PromptQueue AI 3.1.6 extension source. Check that the uploaded ZIP is the same version and that the statements match all of your publishing and support practices before submitting them.
+These drafts are based on the local BulkPromptQueue AI 3.1.6 extension source. Check that the uploaded ZIP is the same version and that the statements match all of your publishing and support practices before submitting them.
 
 ## Single purpose description
 
@@ -59,6 +59,6 @@ The three Limited Use certifications should be selected only if each statement i
 
 The policy linked from the Store must accurately describe this version, including API keys, connected URLs, locally stored prompts and responses, selected AI-provider transfers, and the Flow debugger permission. Do not use the old Flow-only policy if it says API keys are not handled.
 
-The user's PromptQueue AI website is configured as public at `https://promptqueue-ai-316.epiccherry16.chatgpt.site`. A policy page exists in the local website source at `sites/promptqueue-ai/dist/privacy.html`; its public availability and exact deployed contents could not be independently verified in this session. Confirm it loads and accurately reflects the released extension before using it in the Store.
+The public privacy policy is at `https://algorudixai-cloud.github.io/flow-batch-studio-privacy/`. The website also includes a privacy page. Confirm that the policy accurately reflects the uploaded extension and your practices before submitting it to the Store.
 
 Google guidance: https://developer.chrome.com/docs/webstore/cws-dashboard-privacy and https://developer.chrome.com/docs/webstore/program-policies/user-data-faq.

@@ -3,7 +3,12 @@
   "exact_release_zip_loaded": true,
   "optional_hosts_ungranted": true,
   "browser_input_permission_granted": true,
-  "width": 400,
+  "widths": [
+    320,
+    400
+  ],
   "no_horizontal_overflow": true,
+  "legacy_default_migrated": true,
+  "custom_folder_and_queue_preserved": true,
   "page_errors": []
 }

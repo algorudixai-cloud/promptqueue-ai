@@ -168,7 +168,7 @@ async function clickFlowGenerate(q,item){
   const releaseOutside=()=>chrome.debugger.sendCommand(target,'Input.dispatchMouseEvent',{
     type:'mouseReleased',x:-1,y:-1,button:'left',buttons:0,clickCount:1});
   try{
-    if(!chrome.debugger?.attach)throw Error('Enable the browser-input permission for PromptQueue AI in Chrome.');
+    if(!chrome.debugger?.attach)throw Error('Enable the browser-input permission for BulkPromptQueue AI in Chrome.');
     await chrome.debugger.attach(target,'1.3');
     attached=true;
     // Measure after attach because Chrome's debugging notice can resize the viewport.
@@ -313,7 +313,7 @@ async function start(m,c){
   if(!Array.isArray(m.prompts)||!m.prompts.length||m.prompts.length>2000) throw Error('Enter 1 to 2,000 prompts.');
   const clamp=(value,min,max)=>Math.min(max,Math.max(min,Number(value)||0));
   const options={delay:clamp(m.delay,0,3600)*1000,maxRetries:clamp(m.retries,0,5),timeoutMs:clamp(m.timeout||600,10,1800)*1000,
-    autoDownload:!!m.downloads,folder:FlowCore.folder(m.folder||'PromptQueue AI'),settings:m.settings||null,characterConsistency:!!m.characterConsistency};
+    autoDownload:!!m.downloads,folder:FlowCore.folder(m.folder||'BulkPromptQueue AI'),settings:m.settings||null,characterConsistency:!!m.characterConsistency};
   const refs=m.refMap||{};
   const items=m.prompts.map((text,n)=>{
     if(typeof text!=='string'||!text.trim()||text.length>20000) throw Error('Each prompt must contain 1 to 20,000 characters.');
