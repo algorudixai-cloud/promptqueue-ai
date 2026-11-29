@@ -1,0 +1,13 @@
+{
+  "version": "3.1.0",
+  "environment": "Installed Chromium runtime with intercepted Flow UI and pregranted test-origin access",
+  "scenarios": {
+    "saved_draft_retry": {
+      "nativeSends": 3,
+      "sparkleClicks": 0,
+      "completed": 3,
+      "overlap": 0,
+      "diagnosticsVerified": true
+    }
+  }
+}

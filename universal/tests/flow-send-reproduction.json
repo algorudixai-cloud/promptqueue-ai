@@ -1,0 +1,12 @@
+{
+  "version": "3.0.5",
+  "environment": "Installed Chromium runtime with intercepted Flow UI and pregranted test-origin access",
+  "scenarios": {
+    "arrow_before_sparkle": {
+      "reproducedWrongControl": true,
+      "promptInserted": true,
+      "nativeSendCount": 0,
+      "sparkleClicks": 1
+    }
+  }
+}

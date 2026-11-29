@@ -1,0 +1,11 @@
+{
+  "version": "3.0.4",
+  "environment": "Installed Chromium extension with intercepted ChatGPT UI and test-origin access",
+  "scenarios": {
+    "rebuilt_user_bubble": {
+      "reproducedPrematureReview": true,
+      "generationStillActive": true,
+      "submissions": 1
+    }
+  }
+}

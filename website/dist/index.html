@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Import multiple prompts from one TXT or CSV file, connect your AI platform and follow your queue with PromptQueue AI.">
+  <meta name="theme-color" content="#171724">
+  <title>PromptQueue AI — One file. Every prompt.</title>
+  <link rel="icon" href="assets/promptqueue.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site-config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="#top" aria-label="PromptQueue AI home"><img src="assets/promptqueue.svg" alt="" width="44" height="44"><span>PromptQueue <b>AI</b><small>QUEUE. EXECUTE. AUTOMATE.</small></span></a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span class="sr-only">Open menu</span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="#how-it-works">How it works</a><a href="#features">Features</a><a href="#support">Support</a><a class="nav-cta" href="#download">Get extension</a></nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> FOR THE IDEAS YOU WANT TO FINISH</div>
+        <h1>One file.<br><span>Every prompt.</span></h1>
+        <p>Import a file full of prompts, connect your AI platform, and let your queue work through them one at a time.</p>
+        <div class="release-notice" role="note"><strong>Current store release:</strong> Flow Batch Studio 2.0.2 works with Google Flow. The multi-platform features and CSV import below preview PromptQueue AI 3.1.6, which is not yet the public store version.</div>
+        <div class="hero-actions"><a class="button button-primary" href="#download">Get the extension</a><a class="button button-text" href="#how-it-works">See how it works</a></div>
+        <div class="hero-notes"><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg> TXT &amp; CSV import</span><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg> Sequential queue</span><span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10 4 4 8-8"/></svg> Saved progress</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration of one file becoming a prompt queue">
+        <div class="art-orbit art-orbit-one"></div><div class="art-orbit art-orbit-two"></div>
+        <div class="app-window">
+          <div class="app-top"><span class="app-top-brand"><img src="assets/promptqueue.svg" alt="" width="30" height="30"> PromptQueue AI</span><span class="app-top-label">EXAMPLE QUEUE</span></div>
+          <div class="app-body">
+            <div class="file-preview"><div class="file-icon">TXT</div><div><strong>my-prompts.txt</strong><small>One file, three ideas</small></div><span class="file-ready">Ready</span></div>
+            <div class="app-rule"><span>YOUR PROMPTS</span><b>3 items</b></div>
+            <div class="queue-row"><span class="queue-number">01</span><div><strong>Write a product headline</strong><small>Handmade ceramic mug</small></div><span class="queue-badge complete">Completed</span></div>
+            <div class="queue-row"><span class="queue-number">02</span><div><strong>Create a social caption</strong><small>Make the story feel personal</small></div><span class="queue-badge working">Processing</span></div>
+            <div class="queue-row"><span class="queue-number">03</span><div><strong>List product benefits</strong><small>Ready when the response is done</small></div><span class="queue-badge pending">Pending</span></div>
+            <div class="app-progress"><div><span>Queue progress</span><b>1 of 3 complete</b></div><div class="progress-track"><span></span></div></div>
+          </div>
+        </div>
+        <div class="floating-note"><span class="floating-icon">✓</span><div><strong>Import once</strong><small>Keep every prompt in order</small></div></div>
+      </div>
+    </div>
+    <div class="container hero-bottom"><span>BUILT FOR YOUR WORKFLOW</span><div class="hero-bottom-line"></div><span>GO FROM LIST TO PROGRESS</span></div>
+  </section>
+
+  <section class="platform-strip" aria-label="Platform preview for version 3.1.6"><div class="container platform-inner"><p>PLATFORMS IN VERSION 3.1.6</p><div><span>Google Flow</span><span>ChatGPT</span><span>Claude</span><span>Gemini</span><span>Grok</span><span>DeepSeek</span><span>Perplexity</span><span>Custom URL</span></div></div></section>
+
+  <section class="section file-section" id="one-file">
+    <div class="container split-heading"><div><p class="section-kicker">THE IDEA IS SIMPLE</p><h2>More prompts.<br><em>One file.</em></h2></div><div><p>Have a list of ideas? Put them in a single TXT or CSV file. Import it once and see each prompt appear as its own item in your queue.</p><a class="text-link" href="assets/example-prompts.txt" download>Download an example prompt file</a></div></div>
+    <div class="container file-flow">
+      <div class="source-file"><div class="file-title"><span class="file-icon large">TXT</span><div><strong>my-prompts.txt</strong><small>One prompt on each line</small></div><span class="file-extension">.txt</span></div><div class="file-lines"><p><span>01</span> Write a short product headline</p><p><span>02</span> Create a social media caption</p><p><span>03</span> List three product benefits</p></div><div class="file-bottom">ONE FILE <span>•</span> MULTIPLE PROMPTS</div></div>
+      <div class="flow-connector" aria-hidden="true"><span></span><i>↓</i><span></span></div>
+      <div class="queue-card"><div class="queue-card-top"><div><small>AFTER IMPORT</small><strong>Your queue is ready</strong></div><span>3 PROMPTS</span></div><div class="mini-row"><i>1</i><p>Write a short product headline</p><b>Pending</b></div><div class="mini-row"><i>2</i><p>Create a social media caption</p><b>Pending</b></div><div class="mini-row"><i>3</i><p>List three product benefits</p><b>Pending</b></div><p class="mini-foot">Each line becomes a separate prompt.</p></div>
+    </div>
+    <div class="container demo-wrap">
+      <div class="demo-copy"><span class="small-pill">TRY THE FILE PREVIEW</span><h3>See your list take shape.</h3><p>Choose a TXT or CSV file to preview how its prompts will be separated. This preview stays in your browser and does not send anything to an AI site.</p></div>
+      <div class="demo-panel"><div class="demo-head"><div><strong>Prompt file preview</strong><small>Example only · no submissions</small></div><span class="demo-count" id="preview-count">3 prompts</span></div><ol id="preview-list"><li>Write a short headline for a handmade ceramic mug.</li><li>Write an Instagram caption for the same mug.</li><li>List three benefits of a ceramic coffee mug.</li></ol><p class="demo-status" id="preview-status" role="status" aria-live="polite">Example file loaded. Choose your own file to preview it.</p><div class="demo-actions"><label class="button button-dark" for="preview-file">Choose a file</label><input id="preview-file" type="file" accept=".txt,.csv,text/plain,text/csv"><button class="button button-ghost" id="preview-example" type="button">Use example</button></div><p class="demo-hint">TXT: one prompt per line. CSV: use a <code>prompt</code> column for multiple columns.</p></div>
+    </div>
+  </section>
+
+  <section class="section how-section" id="how-it-works"><div class="container"><div class="section-head"><div><p class="section-kicker">A CLEARER WAY TO WORK</p><h2>From file to finished,<br><em>step by step.</em></h2></div><p>Keep the setup simple and the next step visible. PromptQueue AI works alongside the AI site you already use.</p></div>
+    <div class="steps-grid"><article class="step-card"><div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v5h4M9 12h7M9 16h7"/></svg></div><span>STEP 01</span><h3>Put prompts in one file</h3><p>Save multiple prompts in a TXT or CSV file, or paste them directly into the extension.</p></article><article class="step-card"><div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a4 4 0 0 0 6 .4l2-2a4 4 0 0 0-5.7-5.7l-1 1M14 11a4 4 0 0 0-6-.4l-2 2a4 4 0 0 0 5.7 5.7l1-1"/></svg></div><span>STEP 02</span><h3>Connect your AI</h3><p>Open your chat or Flow project, copy its full URL and connect it in PromptQueue AI.</p></article><article class="step-card"><div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 9 6-9 6zM4 5v14"/></svg></div><span>STEP 03</span><h3>Start the queue</h3><p>Import your file and click Start. The extension waits for the current response before moving on.</p></article><article class="step-card"><div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM8 9h8M8 13h5M8 17h6"/></svg></div><span>STEP 04</span><h3>Follow every result</h3><p>See progress, pause or resume, review an item, and export your results when ready.</p></article></div>
+  </div></section>
+
+  <section class="section feature-section" id="features"><div class="container"><div class="section-head"><div><p class="section-kicker">MADE FOR THE WHOLE LIST</p><h2>A little more order.<br><em>A lot less repetition.</em></h2></div><p>From the first imported prompt to the last saved response, the tools you need stay in one place.</p></div>
+    <div class="features-grid"><article class="feature feature-large"><div class="feature-icon">↳</div><h3>One file, multiple prompts</h3><p>Bring in a whole list with TXT or CSV. Edit the imported prompts before the queue begins.</p><div class="feature-example"><span>prompts.csv</span><b>prompt</b><i>Describe a new product</i><i>Write a short caption</i><i>Suggest three headlines</i></div></article><article class="feature"><div class="feature-icon">◷</div><h3>In sequence</h3><p>One prompt is submitted at a time, with configurable delays and retries.</p></article><article class="feature"><div class="feature-icon">▤</div><h3>Progress at a glance</h3><p>Pending, processing and completed statuses make each step easy to follow.</p></article><article class="feature"><div class="feature-icon">Ⅱ</div><h3>Pause and continue</h3><p>Pause the next submission, resume later, or review and skip an item when needed.</p></article><article class="feature"><div class="feature-icon">◇</div><h3>Results and history</h3><p>Keep your queue locally and export text responses or execution logs.</p></article><article class="feature"><div class="feature-icon">▧</div><h3>Google Flow options</h3><p>Use project settings, map existing references and download supported media where available.</p></article></div>
+  </div></section>
+
+  <section class="section video-section" id="watch"><div class="container video-layout"><div><p class="section-kicker">SEE IT IN ACTION</p><h2>Watch a queue<br><em>come to life.</em></h2><p>A short walkthrough of connecting a platform, importing one file with multiple prompts, and following the queue.</p><p class="video-note">The video previews version 3.1.6 with simulated AI responses. The current store release is an earlier Google Flow version.</p></div><div class="video-frame"><video controls preload="none" poster="assets/promo-thumbnail.png"><source src="assets/promptqueue-promo.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="assets/promo-captions.vtt">Your browser cannot play this video. <a href="assets/promptqueue-promo.mp4">Download the video</a>.</video></div></div></section>
+
+  <section class="section support-section" id="support"><div class="container support-layout"><div class="support-intro"><p class="section-kicker">HERE TO HELP</p><h2>Questions?<br><em>Start here.</em></h2><p>Everything you need to get your first queue moving.</p><a class="button button-dark" href="assets/user-manual.pdf" target="_blank" rel="noopener">View the v3.1.6 guide (preview)</a><a class="support-contact" id="support-contact" hidden>Contact support</a></div><div class="faq-list">
+    <details><summary>How do I put multiple prompts in one file?</summary><p>For the current store release, create a TXT file with one prompt on each line and import it in the extension. The version 3.1.6 preview also supports CSV files with a <code>prompt</code> column. <a href="assets/example-prompts.txt" download>Download the example file.</a></p></details>
+    <details><summary>What happens after I press Start?</summary><p>The queue submits one prompt and waits for the current response or generation to complete before moving to the next. If the result is uncertain or the site changes, it may pause for review.</p></details>
+    <details><summary>What if the next prompt does not start?</summary><p>Check that the correct chat or project is open, the previous response has finished, and the queue is not paused. If an item needs review, inspect the original conversation before retrying to avoid a duplicate.</p></details>
+    <details><summary>Can I use Google Flow for images or video?</summary><p>Yes, where your Flow account supports it. Connect an open project, choose its settings, and enable media downloads if appropriate. Provider credits, limits and interface changes can affect the result.</p></details>
+    <details><summary>Where are my prompts and results saved?</summary><p>The current store release saves queue information in your Chrome profile and sends prompts to the connected service. The file preview on this website runs locally in your browser.</p></details>
+    <details id="install-steps"><summary>How do I install the extension?</summary><p id="install-help">Click Add to Chrome to open the Chrome Web Store listing, then click Add to Chrome on the listing and follow the installation steps. The current store release is Flow Batch Studio for Google Flow.</p></details>
+    <details class="support-builder"><summary>Prepare a support request</summary><div class="support-form"><p>Describe the issue, then copy the message into your support conversation. Do not include passwords or API keys.</p><label for="support-platform">AI platform</label><select id="support-platform"><option>Google Flow</option><option>ChatGPT</option><option>Claude</option><option>Gemini</option><option>Another platform</option></select><label for="support-issue">What happened?</label><textarea id="support-issue" rows="3" maxlength="1000" placeholder="For example: The queue pauses after the first prompt."></textarea><button class="button button-dark" id="support-copy" type="button">Copy support message</button><p id="support-status" class="support-status" role="status" aria-live="polite"></p></div></details>
+  </div></div></section>
+
+  <section class="download-section" id="download"><div class="container download-box"><div class="download-copy"><p class="section-kicker">READY WHEN YOU ARE</p><h2>One file.<br>Room for <em>every idea.</em></h2><p>Start with a list of prompts and give each one a place in your workflow.</p><div class="download-actions"><a class="button button-primary" id="primary-download" href="https://chromewebstore.google.com/detail/flow-batch-studio/ghflheicilkbiifaidnfcpiijdmgfekd" target="_blank" rel="noopener noreferrer">Add to Chrome</a><a class="button button-outline" href="#install-steps">Installation steps</a></div><p class="download-caption" id="download-caption">The current store release is Flow Batch Studio 2.0.2 for Google Flow.</p></div><div class="download-art" aria-hidden="true"><div class="download-art-ring"></div><img src="assets/promptqueue.svg" alt="" width="190" height="190"><span class="download-art-line">Queue. Execute. Automate.</span></div></div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><a class="brand footer-brand" href="#top"><img src="assets/promptqueue.svg" alt="" width="40" height="40"><span>PromptQueue <b>AI</b><small>QUEUE. EXECUTE. AUTOMATE.</small></span></a><p>An independent tool for a more organized prompt workflow.</p><div><a href="#how-it-works">How it works</a><a href="#support">Support</a><a href="privacy.html">Privacy</a></div></div><div class="container footer-bottom">PromptQueue AI · An independent extension. Provider access, terms and limits apply.</div></footer>
+</body>
+</html>

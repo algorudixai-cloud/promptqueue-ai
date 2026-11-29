@@ -1,0 +1,9 @@
+PromptQueue AI helps you organize and run a queue of prompts from Chrome's side panel.
+
+Enter prompts directly or import multiple prompts from a TXT or CSV file. Connect a supported AI chat or generation project, then start the queue. The extension submits prompts in order and waits for the current response or generation before continuing. If the result cannot be confirmed, the queue may pause for review.
+
+You can set delays, track progress, pause or resume, and retry or skip an item. You can also export responses and logs or download generated media where supported.
+
+Prompt drafts, queue progress, responses, and settings are stored locally in Chrome. Prompts are sent to the service you connect. Some websites may require manual setup. You need your own account and must follow the provider's terms and usage limits.
+
+PromptQueue AI is an independent extension.

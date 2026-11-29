@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+node_modules/
+dist/
+!website/dist/
+!website/dist/**
+.DS_Store
+Thumbs.db

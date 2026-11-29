@@ -1,0 +1,14 @@
+{
+  "version": "3.1.6",
+  "environment": "Exact runtime ZIP, isolated Chromium, real extension storage, no provider requests",
+  "checks": [
+    "26 TXT prompts immediately visible; BOM/CRLF/blank lines handled",
+    "Repeated imports append once; edits/removals and visible order persist after panel reload",
+    "Clear prompts removes the displayed draft and persists",
+    "Multiline CSV, blank paragraphs, literal prompt row, quotes and Unicode remain separate editable entries",
+    "Invalid CSV edits are visible; failed/empty/oversized-count imports preserve the current draft",
+    "Older hidden imports migrate once into the visible editor in the original queue order",
+    "Legacy multiline imports migrate without splitting or losing a prompt named prompt"
+  ],
+  "page_errors": []
+}

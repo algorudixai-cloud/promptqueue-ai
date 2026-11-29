@@ -1,0 +1,77 @@
+{
+  "version": "3.1.0",
+  "environment": "Installed Chromium runtime with intercepted Flow UI and pregranted test-origin access",
+  "scenarios": {
+    "trusted_pointer_required": {
+      "nativeSends": 3,
+      "trustedClicks": 3,
+      "sparkleClicks": 0,
+      "completed": 3,
+      "overlap": 0,
+      "diagnosticsVerified": true
+    },
+    "arrow_before_sparkle": {
+      "nativeSends": 3,
+      "trustedClicks": 3,
+      "sparkleClicks": 0,
+      "completed": 3,
+      "overlap": 0,
+      "diagnosticsVerified": true
+    },
+    "commit_on_blur": {
+      "nativeSends": 3,
+      "trustedClicks": 3,
+      "sparkleClicks": 0,
+      "completed": 3,
+      "overlap": 0,
+      "diagnosticsVerified": true
+    },
+    "rerendered_editor": {
+      "nativeSends": 3,
+      "trustedClicks": 3,
+      "sparkleClicks": 0,
+      "completed": 3,
+      "overlap": 0,
+      "diagnosticsVerified": true
+    },
+    "svg_arrow": {
+      "nativeSends": 3,
+      "trustedClicks": 3,
+      "sparkleClicks": 0,
+      "completed": 3,
+      "overlap": 0,
+      "diagnosticsVerified": true
+    },
+    "disabled_arrow": {
+      "nativeSends": 3,
+      "trustedClicks": 3,
+      "sparkleClicks": 0,
+      "completed": 3,
+      "overlap": 0,
+      "diagnosticsVerified": true
+    },
+    "delayed_acceptance": {
+      "nativeSends": 3,
+      "trustedClicks": 3,
+      "sparkleClicks": 0,
+      "completed": 3,
+      "overlap": 0,
+      "diagnosticsVerified": true
+    },
+    "saved_draft_retry": {
+      "nativeSends": 3,
+      "trustedClicks": 3,
+      "sparkleClicks": 0,
+      "completed": 3,
+      "overlap": 0,
+      "diagnosticsVerified": true
+    },
+    "no_acceptance": {
+      "nativeSends": 1,
+      "accepted": false,
+      "nextPrompt": "pending",
+      "queueStatus": "paused",
+      "diagnosticsVerified": true
+    }
+  }
+}

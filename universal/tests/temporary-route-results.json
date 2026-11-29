@@ -1,0 +1,46 @@
+{
+  "version": "3.0.5",
+  "environment": "Installed Chromium runtime with intercepted ChatGPT UI and pregranted test-origin access",
+  "scenarios": {
+    "persist_during_generation": {
+      "completed": 3,
+      "submissions": 3,
+      "overlap": 0,
+      "capturedImages": 3,
+      "connectionURLSynchronized": true
+    },
+    "stay_temporary": {
+      "completed": 3,
+      "submissions": 3,
+      "overlap": 0,
+      "capturedImages": 3,
+      "connectionURLSynchronized": true
+    },
+    "raw_colon": {
+      "completed": 3,
+      "submissions": 3,
+      "overlap": 0,
+      "capturedImages": 3,
+      "connectionURLSynchronized": true
+    },
+    "remounted_message": {
+      "completed": 3,
+      "submissions": 3,
+      "overlap": 0,
+      "capturedImages": 3,
+      "connectionURLSynchronized": true
+    },
+    "persist_between_prompts": {
+      "completed": 3,
+      "submissions": 3,
+      "overlap": 0,
+      "capturedImages": 3,
+      "connectionURLSynchronized": true
+    },
+    "different_conversation": {
+      "rejected": true,
+      "submissions": 1,
+      "nextPrompt": "pending"
+    }
+  }
+}

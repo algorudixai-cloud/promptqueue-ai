@@ -1,0 +1,62 @@
+<!doctype html><meta charset="utf-8"><title>Flow adapter test fixture</title>
+<style>body{font:16px sans-serif} flow-prompt-box,flow-image-tile,flow-video-tile{display:block;padding:12px;border:1px solid #ddd} [contenteditable]{min-height:40px;border:1px solid #777} button{padding:8px} .cdk-overlay-pane{position:fixed;top:40px;left:20px;background:white;padding:20px;z-index:5} .cdk-overlay-backdrop{position:fixed;inset:0;background:#0002} img{width:160px;height:160px}</style>
+<main id="grid"></main>
+<flow-prompt-box>
+  <div contenteditable="true" class="ProseMirror" role="textbox"></div>
+  <div id="chips"></div>
+  <button id="add"><mat-icon>add</mat-icon></button>
+  <button class="settings-trigger-button">Nano Banana Pro · 1x</button>
+  <button class="agent-mode-chip" aria-pressed="false">Agent</button>
+  <button id="generate" disabled><mat-icon>arrow_forward</mat-icon></button>
+</flow-prompt-box>
+<script>
+window.clicks=0;window.configuration={mode:'image',outputs:1,videoType:'Ingredients'};
+window.assets=['hero_face','start.png','end.png'];
+window.assetBindings=[];window.nextBehavior='success';window.frameSlot=null;
+const editor=document.querySelector('[contenteditable]');
+editor.addEventListener('input',()=>document.querySelector('#generate').disabled=!editor.textContent.trim());
+document.querySelector('.agent-mode-chip').onclick=e=>e.currentTarget.setAttribute('aria-pressed',e.currentTarget.getAttribute('aria-pressed')==='true'?'false':'true');
+function closeOverlay(){document.querySelectorAll('.cdk-overlay-pane,.cdk-overlay-backdrop').forEach(e=>e.remove());}
+function overlay(content){closeOverlay();const b=document.createElement('div');b.className='cdk-overlay-backdrop';b.onclick=closeOverlay;document.body.append(b);const p=document.createElement('div');p.className='cdk-overlay-pane';p.innerHTML=content;document.body.append(p);return p;}
+function chip(name){
+ const b=document.createElement('button');b.className='chip-container';b.innerHTML='<img alt="Ingredient image" src="/test-media/ref.png"><span>'+name+'</span><mat-icon>cancel</mat-icon>';
+ const slot=frameSlot;frameSlot=null;
+ b.onclick=()=>{if(slot!==null){const empty=document.createElement('button');empty.className='empty-chip';empty.textContent=slot===0?'Start':'End';empty.onclick=()=>{frameSlot=slot;openPicker();};b.replaceWith(empty);}else b.remove();window.assetBindings=window.assetBindings.filter(n=>n!==name);};
+ if(slot!==null)document.querySelector('#slots').children[slot].replaceWith(b);else document.querySelector('#chips').append(b);window.assetBindings.push(name);
+}
+function updateSlots(){
+ document.querySelector('#slots')?.remove();
+ if(configuration.mode!=='video'||configuration.videoType!=='Frames')return;
+ const holder=document.createElement('div');holder.id='slots';
+ for(let slot=0;slot<2;slot++){const b=document.createElement('button');b.className='empty-chip';b.textContent=slot===0?'Start':'End';b.onclick=()=>{frameSlot=slot;openPicker();};holder.append(b);}
+ document.querySelector('#chips').append(holder);
+}
+function openPicker(){
+ const p=overlay('<flow-add-menu-popover-content><input type="text" aria-label="Search assets"><div id="options"></div><button class="detail-add-to-prompt-btn">Add to prompt</button></flow-add-menu-popover-content>');
+ let chosen=null;
+ function list(){const input=p.querySelector('input');p.querySelector('#options').replaceChildren();for(const name of assets.filter(a=>a.includes(input.value))){const b=document.createElement('button');b.setAttribute('role','option');b.className='asset-item';b.textContent=name;b.onclick=()=>{chosen=name;};p.querySelector('#options').append(b);}}
+ p.querySelector('input').oninput=list;p.querySelector('.detail-add-to-prompt-btn').onclick=()=>{if(chosen){chip(chosen);closeOverlay();}};list();
+}
+document.querySelector('#add').onclick=openPicker;
+document.querySelector('.settings-trigger-button').onclick=()=>{
+ const p=overlay('<flow-prompt-box-settings></flow-prompt-box-settings>');const pane=p.firstElementChild;
+ const groups=[['mode',[['imageImage','image'],['videocamVideo','video']]],['videoType',[['crop_freeFrames','Frames'],['chrome_extensionIngredients','Ingredients']]],['aspect',[['16:9','16:9'],['9:16','9:16']]],['duration',[['4s','4s'],['6s','6s'],['8s','8s']]],['outputs',[['x1',1],['x2',2],['x3',3],['x4',4]]]];
+ for(const [key,options] of groups){const g=document.createElement('div');g.setAttribute('role','radiogroup');for(const [title,value] of options){const b=document.createElement('button');b.setAttribute('role','radio');b.setAttribute('aria-checked',String(configuration[key]===value));b.textContent=title;b.onclick=()=>{configuration[key]=value;g.querySelectorAll('button').forEach(x=>x.setAttribute('aria-checked','false'));b.setAttribute('aria-checked','true');document.querySelector('.settings-trigger-button').textContent='Nano Banana Pro · '+configuration.outputs+'x';if(key==='mode'||key==='videoType')updateSlots();};g.append(b);}pane.append(g);}
+ const model=document.createElement('button');model.textContent='Nano Banana Pro';model.setAttribute('aria-haspopup','menu');model.onclick=()=>{const menu=document.createElement('div');menu.setAttribute('role','menu');for(const name of ['Nano Banana Pro','Nano Banana 2']){const option=document.createElement('button');option.setAttribute('role','menuitem');option.textContent=name;option.onclick=()=>{model.textContent=name;menu.remove();};menu.append(option);}p.append(menu);};pane.append(model);
+};
+document.addEventListener('keydown',e=>{if(e.key==='Escape') closeOverlay();});
+document.querySelector('#generate').onclick=()=>{
+ window.clicks++;window.lastPrompt=editor.textContent;window.lastReferences=[...assetBindings];
+ if(nextBehavior==='reject') {const alert=document.createElement('div');alert.setAttribute('role','alert');alert.textContent='Prompt must be provided';document.body.append(alert);return;}
+ if(nextBehavior==='timeout') return;
+ for(let n=0;n<configuration.outputs;n++) {
+   const tile=document.createElement(configuration.mode==='video'?'flow-video-tile':'flow-image-tile');tile.innerHTML='<p>'+editor.textContent+'</p><div role="progressbar">Generating</div>';document.querySelector('#grid').prepend(tile);
+   setTimeout(()=>{
+    if(nextBehavior==='partial'&&n>0)return;
+    tile.querySelector('[role="progressbar"]').remove();
+    if(configuration.mode==='video') {const v=document.createElement('video');v.src='/test-media/generated-'+clicks+'-'+n+'.mp4';tile.append(v);}
+    else {const image=document.createElement('img');image.alt=editor.textContent;if(nextBehavior==='blob')fetch('/test-media/ref.png').then(r=>r.blob()).then(b=>image.src=URL.createObjectURL(b));else image.src='/test-media/generated-'+clicks+'-'+n+'.png';tile.append(image);}
+   },150+n*250);
+ }
+};
+</script>

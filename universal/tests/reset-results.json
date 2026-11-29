@@ -1,0 +1,50 @@
+{
+  "version": "3.1.6",
+  "environment": "Installed Chromium runtime, intercepted provider interfaces, test-only host grants",
+  "scenarios": {
+    "empty_reset": {
+      "working": true,
+      "bottomButton": true
+    },
+    "gpt_waiting": {
+      "allExtensionDataCleared": true,
+      "defaultsRestored": true,
+      "emptyAfterReopen": true,
+      "adapterReleased": true,
+      "providerGenerationContinued": true,
+      "reconnectCompleted": 2,
+      "pendingOldPromptSent": false,
+      "overlap": 0
+    },
+    "flow_waiting": {
+      "allExtensionDataCleared": true,
+      "defaultsRestored": true,
+      "emptyAfterReopen": true,
+      "adapterReleased": true,
+      "providerGenerationContinued": true,
+      "reconnectCompleted": 2,
+      "pendingOldPromptSent": false,
+      "overlap": 0
+    },
+    "gpt_preparing": {
+      "allExtensionDataCleared": true,
+      "defaultsRestored": true,
+      "emptyAfterReopen": true,
+      "adapterReleased": true,
+      "providerGenerationContinued": true,
+      "reconnectCompleted": 2,
+      "pendingOldPromptSent": false,
+      "overlap": 0
+    },
+    "pending_file_and_other_panel": {
+      "lateImportIgnored": true,
+      "otherPanelCleared": true,
+      "allExtensionDataCleared": true
+    },
+    "late_connection": {
+      "oldConnectIgnored": true,
+      "allExtensionDataCleared": true
+    }
+  },
+  "page_errors": []
+}

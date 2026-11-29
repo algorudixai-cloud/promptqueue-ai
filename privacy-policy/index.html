@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How PromptQueue AI handles prompts, AI responses, API keys, and other data.">
+  <title>PromptQueue AI — Privacy Policy</title>
+  <style>
+    :root{color-scheme:light;--ink:#20243a;--muted:#555e73;--accent:#5248c9;--line:#e6e4f0}
+    body{margin:0;background:#f5f4fa;color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{max-width:780px;margin:40px auto;padding:36px;background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 14px 40px rgba(46,35,87,.06)}
+    h1,h2{line-height:1.25;letter-spacing:-.015em}h1{font-size:2rem;margin:0 0 8px}h2{margin:34px 0 12px;font-size:1.25rem}
+    a{color:var(--accent);overflow-wrap:anywhere}li{margin:6px 0}.date{color:var(--muted);margin-top:0}
+    .summary{padding:18px 20px;border-radius:12px;border:1px solid #dedafc;background:#f5f3ff}
+    .summary p{margin:0}.summary p+p{margin-top:10px}
+    @media(max-width:600px){main{margin:0;padding:24px;border:0;border-radius:0}h1{font-size:1.75rem}}
+  </style>
+</head>
+<body>
+<main>
+  <h1>PromptQueue AI Privacy Policy</h1>
+  <p class="date">Last updated: November 29, 2026</p>
+
+  <p>PromptQueue AI is an independent Chrome extension that helps you run prompt queues on AI platforms. This policy describes version 3.1.6 of the extension. The AI providers and websites you choose have their own privacy policies.</p>
+
+  <div class="summary">
+    <p><strong>Your prompts:</strong> The extension stores your prompts on your device and sends them to the AI provider you choose when you run a queue. It does not separately send your prompts or responses to the publisher or a publisher-operated server.</p>
+    <p>Your chosen provider receives your prompts and may process or retain them under its own terms and privacy policy.</p>
+  </div>
+
+  <h2>Information the extension handles</h2>
+  <p>To provide the features you request, the extension handles prompts you type or import, AI replies and generated-media links, the chat or project URL you connect, reference asset names, settings, queue status, timestamps, download records, and error or execution logs. Prompts and replies can include personal or sensitive information if you choose to include it.</p>
+  <p>The extension reads the relevant input and response areas of the AI site you connect to. It does not read the browser's general browsing-history database. In browser mode, signing in remains between you and the AI website; the extension does not collect website passwords or sign-in cookies.</p>
+
+  <h2>How your information is used</h2>
+  <p>Your information is used to connect to your chosen AI site or API, submit prompts in sequence, observe responses, show progress, recover queues, save results you request, and export responses or logs. The extension does not use your prompts for publisher-operated advertising or analytics.</p>
+
+  <h2>Local storage and retention</h2>
+  <p>The extension saves drafts, queues, responses, connected URLs, preferences, and history in local Chrome extension storage on your device. These records remain until you use the extension's Reset feature, remove its data, or uninstall the extension. The extension does not maintain a separate publisher-operated archive of your queues.</p>
+  <p>Downloaded media and exported files remain on your device until you delete them. Reset and uninstall do not delete those files, cancel a request already accepted by a provider, or remove data held by the provider.</p>
+
+  <h2>AI providers and optional API keys</h2>
+  <p>When you start a queue, your prompts are sent to the AI service you connected. In browser mode, the extension interacts with that service's open tab. In optional API mode for supported providers, the extension sends your prompt and API key directly to the selected provider's official API. The extension does not send the key to a publisher-operated server.</p>
+  <p>API keys are kept in Chrome session storage and are cleared when Chrome restarts or the extension is reloaded. They are not included in the extension's saved queues, response exports, or execution history. Protect access to your device and Chrome profile.</p>
+
+  <h2>Generated media, exports, and support</h2>
+  <p>When you request a media download, Chrome contacts the media host. Response exports and execution logs may contain prompts, replies, connected URLs, or media links. Keep them private and review them before sharing.</p>
+  <p>If you choose to contact us through the <a href="https://github.com/algorudixai-cloud/flow-batch-studio-privacy/issues" rel="noopener noreferrer">public support repository</a>, GitHub receives whatever you submit. Do not post private prompts, API keys, passwords, or signed media URLs in a public issue.</p>
+
+  <h2>Permissions and site access</h2>
+  <ul>
+    <li><strong>storage and unlimitedStorage:</strong> save settings, prompts, results, and large queues locally.</li>
+    <li><strong>sidePanel:</strong> display connection, prompt, and queue controls beside your AI website.</li>
+    <li><strong>scripting:</strong> run bundled extension scripts on a connected site to submit prompts and observe results.</li>
+    <li><strong>downloads:</strong> save requested media and exports and track media-download status.</li>
+    <li><strong>alarms:</strong> schedule queue delays and help restore background coordination.</li>
+    <li><strong>debugger:</strong> send browser-level mouse input to Google Flow's Generate button when you run a Flow queue. The extension checks the target, briefly attaches to the connected Flow tab, and detaches after the action. It does not use the debugger API for network inspection or collecting credentials.</li>
+    <li><strong>Optional HTTPS site access:</strong> connect to AI sites and custom URLs you select, or to supported provider APIs. The extension asks Chrome for access to the selected origin when you connect.</li>
+  </ul>
+  <p>You can manage granted site access and remove the extension through Chrome's extension settings. Revoking access may prevent a connection from working.</p>
+
+  <h2>Open-source information and transparency</h2>
+  <p>The extension package contains readable JavaScript, HTML, and CSS. You can inspect the <a href="https://github.com/algorudixai-cloud/promptqueue-ai" rel="noopener noreferrer">extension source on GitHub</a>. This privacy policy's source is available in its <a href="https://github.com/algorudixai-cloud/flow-batch-studio-privacy" rel="noopener noreferrer">public GitHub repository</a>. No open-source license for the extension has been specified.</p>
+
+  <h2>Limited use</h2>
+  <p>PromptQueue AI uses information obtained through Chrome APIs to provide its user-requested prompt-queue features, consistent with the Chrome Web Store User Data Policy and its Limited Use requirements. The extension does not sell user data or use it for personalized advertising, unrelated profiling, creditworthiness, or lending. Prompts are sent to the AI provider selected by the user to perform the requested task.</p>
+
+  <h2>Changes and contact</h2>
+  <p>We will update this policy if the extension's data practices change. For questions, use the public support repository linked above without including private information. GitHub Pages hosts this policy and may process connection information under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer">GitHub's privacy statement</a>.</p>
+  <p>PromptQueue AI is not affiliated with or endorsed by Google, OpenAI, Anthropic, or the other AI providers it can connect to.</p>
+</main>
+</body>
+</html>

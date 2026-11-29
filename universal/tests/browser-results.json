@@ -1,0 +1,16 @@
+{
+  "gpt": "2 sequential replies, exactly 2 sends",
+  "claude": "2 sequential replies, exactly 2 sends",
+  "gemini": "2 sequential replies, exactly 2 sends",
+  "grok": "2 sequential replies, exactly 2 sends",
+  "deepseek": "2 sequential replies, exactly 2 sends",
+  "perplexity": "2 sequential replies, exactly 2 sends",
+  "custom": "2 sequential replies, exactly 2 sends",
+  "draft_and_skip": "passed",
+  "pause_close_resume": "passed",
+  "reload_no_replay": "passed",
+  "csv_and_exports": "visible multiline CSV prompts, exactly one send per row and exports passed",
+  "flow_downloads": "2 actual Chrome Downloads completed",
+  "flow": "2 generations, exactly 2 clicks",
+  "environment": "Isolated Chromium 159.0.8154.6; provider traffic intercepted; runtime ZIP with test-only pregranted host access because headless Chrome cannot answer runtime permission dialogs"
+}

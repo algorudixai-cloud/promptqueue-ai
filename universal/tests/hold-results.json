@@ -1,0 +1,46 @@
+{
+  "version": "3.0.5",
+  "environment": "Installed Chromium extension with intercepted ChatGPT UI and test-origin access",
+  "scenarios": {
+    "rebuilt_user_bubble": {
+      "submissions": 3,
+      "overlap": 0,
+      "heldWhileProcessing": true,
+      "holdChecks": 44,
+      "queueCompleted": true,
+      "observedWithoutResending": false
+    },
+    "collapsed_user_bubble": {
+      "submissions": 3,
+      "overlap": 0,
+      "heldWhileProcessing": true,
+      "holdChecks": 43,
+      "queueCompleted": true,
+      "observedWithoutResending": false
+    },
+    "resume_existing_response": {
+      "submissions": 3,
+      "overlap": 0,
+      "heldWhileProcessing": true,
+      "holdChecks": 7,
+      "queueCompleted": true,
+      "observedWithoutResending": true
+    },
+    "resume_completed_response": {
+      "submissions": 3,
+      "overlap": 0,
+      "heldWhileProcessing": null,
+      "holdChecks": 0,
+      "queueCompleted": true,
+      "observedWithoutResending": true
+    },
+    "preexisting_generation": {
+      "submissions": 3,
+      "overlap": 0,
+      "heldWhileProcessing": true,
+      "holdChecks": 42,
+      "queueCompleted": true,
+      "observedWithoutResending": false
+    }
+  }
+}

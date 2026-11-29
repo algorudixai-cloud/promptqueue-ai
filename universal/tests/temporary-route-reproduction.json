@@ -1,0 +1,11 @@
+{
+  "version": "3.0.3",
+  "environment": "Installed Chromium runtime with intercepted ChatGPT UI and pregranted test-origin access",
+  "scenarios": {
+    "persist_during_generation": {
+      "reproduced": true,
+      "status": "review",
+      "submissions": 1
+    }
+  }
+}

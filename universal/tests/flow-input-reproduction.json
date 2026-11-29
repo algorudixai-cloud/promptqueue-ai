@@ -1,0 +1,13 @@
+{
+  "version": "3.0.6",
+  "environment": "Installed Chromium runtime with intercepted Flow UI and pregranted test-origin access",
+  "scenarios": {
+    "trusted_pointer_required": {
+      "reproducedUnconfirmedGenerate": true,
+      "rejectedScriptClicks": 1,
+      "sendsBeforeManualClick": 0,
+      "manualBrowserClickWorked": true,
+      "nextPrompt": "pending"
+    }
+  }
+}

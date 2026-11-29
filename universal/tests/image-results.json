@@ -1,0 +1,20 @@
+{
+  "normal_chat": {
+    "prompts": 3,
+    "clicks": 3,
+    "overlap": 0,
+    "captured_images": 3
+  },
+  "project_chat": {
+    "prompts": 3,
+    "clicks": 3,
+    "overlap": 0,
+    "captured_images": 3
+  },
+  "image_outside_turns": {
+    "prompts": 3,
+    "clicks": 3,
+    "overlap": 0,
+    "captured_images": 3
+  }
+}
