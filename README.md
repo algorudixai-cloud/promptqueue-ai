@@ -60,6 +60,18 @@ and [test notes](universal/TESTING.md) for setup, permissions, and limitations.
 The extension has no runtime build dependency. Node.js 22 or newer and Python
 with Playwright and Chromium are used for the automated checks.
 
+To create a complete delivery ZIP containing the Chrome Web Store package,
+listing images, promotional video and user guide, run:
+
+```powershell
+python scripts/build_release_bundle.py
+```
+
+Extract the complete delivery ZIP first. Upload the inner extension ZIP to the
+Store's Package tab and add the images and YouTube video link separately in the
+Store listing. The video and guide demonstrate version 3.1.6; version 3.1.7
+keeps the same workflow.
+
 ```powershell
 node --test --test-isolation=none universal/tests/policy.cjs universal/tests/worker.cjs universal/tests/api.cjs
 python universal/package.py
