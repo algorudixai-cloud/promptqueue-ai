@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "minimum_chrome_version": "120",
   "name": "BulkPromptQueue AI",
-  "version": "3.1.6",
+  "version": "3.1.7",
   "description": "Run sequential prompt queues on connected AI platforms, review results, and export responses and generation logs.",
   "permissions": ["storage", "unlimitedStorage", "sidePanel", "scripting", "alarms", "downloads", "debugger"],
   "optional_host_permissions": ["https://*/*"],

@@ -1,10 +1,10 @@
 # BulkPromptQueue AI
 
-BulkPromptQueue AI 3.1.6 is a Manifest V3 Chrome extension for sequential bulk prompt queues. It includes Google Flow media automation and browser adapters for ChatGPT, Claude, Gemini, Grok, DeepSeek, Perplexity and custom HTTPS sites. It was previously named Prompt Desk.
+BulkPromptQueue AI 3.1.7 is a Manifest V3 Chrome extension for sequential bulk prompt queues. It includes Google Flow media automation and browser adapters for ChatGPT, Claude, Gemini, Grok, DeepSeek, Perplexity and custom HTTPS sites. It was previously named Prompt Desk.
 
 ## Install
 
-1. Extract `promptqueue-ai-3.1.6.zip` into a permanent folder.
+1. Extract `bulkpromptqueue-ai-3.1.7.zip` into a permanent folder.
 2. Open `chrome://extensions`.
 3. Turn on Developer mode.
 4. Click Load unpacked and select the extracted folder containing manifest.json.

@@ -292,7 +292,7 @@
           textLength:element.textContent.length,
           images:[...(element.matches('img')?[element]:element.querySelectorAll('img'))].map(i=>({loaded:i.complete,width:i.naturalWidth,height:i.naturalHeight,
             generatedHint:/generated image/i.test(i.alt),insideButton:!!i.closest('button,[role="button"]')}))});
-        respond({version:'3.1.6',path:location.pathname.split('/').map(part=>['','g','c','project','app','new','search'].includes(part)?part:'ID').join('/'),hasQuery:!!location.search,
+        respond({version:'3.1.7',path:location.pathname.split('/').map(part=>['','g','c','project','app','new','search'].includes(part)?part:'ID').join('/'),hasQuery:!!location.search,
           activeOperation:!!active,hasFinishedResult:!!finished,busy:!!busy(c),
           inputs:controls(c,'input').map(e=>({tag:e.tagName,editable:e.isContentEditable,enabled:usable(e),draftLength:value(e).length})),
           sendControls:controls(c,'send').map(e=>({tag:e.tagName,enabled:usable(e)})),

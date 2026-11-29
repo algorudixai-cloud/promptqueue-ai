@@ -1,6 +1,6 @@
 ﻿# Verification and compatibility
 
-Current runtime is 3.1.6. Branding, status-color, full reset, import/display and URL-help verification date is November 29, 2026. The Flow browser-input regression results below were recorded for 3.1.0 on November 28, 2026.
+Current runtime is 3.1.7. Branding, status-color, full reset, import/display and URL-help verification date is November 29, 2026. The Flow browser-input regression results below were recorded for 3.1.0 on November 28, 2026.
 
 The automated checks use local provider-interface fixtures. They execute the installed MV3 extension, its service worker, content adapters and Chrome APIs. Signed-in platform acceptance remains pending. The browser-access host and native desktop pipe were unavailable when last checked during the 3.1.0 repair.
 

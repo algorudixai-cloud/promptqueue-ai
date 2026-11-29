@@ -5,10 +5,9 @@ paste prompts or import them from a file, connect a supported AI site, and
 follow each item as it is processed. The extension also supports saved queues,
 response exports, and downloads where the connected site makes media available.
 
-This repository contains the **3.1.6 source and documentation**. The current
-public Chrome Web Store listing installs **Flow Batch Studio 2.0.2**, an earlier
-Google Flow-only release. The multi-platform 3.1.6 source has not yet replaced
-that public release.
+This repository contains the **3.1.7 source**. The current public Chrome Web
+Store listing is **PromptQueue AI 3.1.6**. The renamed BulkPromptQueue AI 3.1.7
+package must be submitted and approved before it replaces the public release.
 
 ## Links
 
@@ -43,7 +42,7 @@ simulated AI responses.
 To install the currently published release, use the Chrome Web Store link
 above. It is a different version from the source in this repository.
 
-## Use version 3.1.6
+## Use version 3.1.7
 
 1. Open a compatible AI chat or a Flow project and sign in to the service.
 2. Open the extension's side panel and connect the chat or project URL.

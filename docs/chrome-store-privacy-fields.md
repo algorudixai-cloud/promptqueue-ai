@@ -1,6 +1,6 @@
-# BulkPromptQueue AI 3.1.6 — Chrome Web Store privacy fields
+# BulkPromptQueue AI 3.1.7 — Chrome Web Store privacy fields
 
-These drafts are based on the local BulkPromptQueue AI 3.1.6 extension source. Check that the uploaded ZIP is the same version and that the statements match all of your publishing and support practices before submitting them.
+These drafts are based on the local BulkPromptQueue AI 3.1.7 extension source. Check that the uploaded ZIP is the same version and that the statements match all of your publishing and support practices before submitting them.
 
 ## Single purpose description
 
@@ -40,7 +40,7 @@ Supports user-selected AI sites and custom HTTPS URLs, plus the supported OpenAI
 
 ## Remote code
 
-The 3.1.6 runtime bundles its executable JavaScript. It uses API responses as data and does not load remotely hosted extension code. Select “No, I am not using remote code” if the uploaded package matches this source.
+The 3.1.7 runtime bundles its executable JavaScript. It uses API responses as data and does not load remotely hosted extension code. Select “No, I am not using remote code” if the uploaded package matches this source.
 
 ## Data usage
 

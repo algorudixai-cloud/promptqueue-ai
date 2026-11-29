@@ -410,7 +410,7 @@
       try{selectedButton=submitButton();}catch(error){detectionError=error.message;}
       const allowedIcons=['arrow_forward','arrow_forward_alt','arrow_right','send','auto_awesome','add','close','cancel','settings','tune'];
       const controls=root?all('button,[role="button"],input[type="submit"]',root):[];
-      respond({version:'3.1.6',projectConnected:!!C.route(location.href)?.projectId,composerPresent:!!root,
+      respond({version:'3.1.7',projectConnected:!!C.route(location.href)?.projectId,composerPresent:!!root,
         editorKind:e?.tagName||null,editorTextLength:(e?.value??text(e)).length,agent:agentState(),
         detectionError,generateFound:!!selectedButton,
         controls:controls.map(button=>({tag:button.tagName,selected:button===selectedButton,enabled:enabled(button),

@@ -130,7 +130,7 @@
       $('support-issue').focus();
       return;
     }
-    const message = 'BulkPromptQueue AI 3.1.6\nAI platform: ' + $('support-platform').value + '\nWhat happened: ' + issue;
+    const message = 'BulkPromptQueue AI\nAI platform: ' + $('support-platform').value + '\nWhat happened: ' + issue;
     try {
       await navigator.clipboard.writeText(message);
       $('support-status').textContent = 'Copied. Paste the message into your support conversation.';
