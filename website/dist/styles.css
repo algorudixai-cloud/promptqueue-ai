@@ -32,3 +32,42 @@
 
 .overview-image{margin:48px 0 45px;text-align:center}.overview-image img{width:100%;height:auto;border:1px solid #e5e1f4;border-radius:18px}.overview-image figcaption{margin-top:12px;font-size:12px;color:#696b79}
 @media(max-width:380px){.site-header .nav-wrap{gap:8px}.site-header .brand{font-size:15px;letter-spacing:-.7px}}
+
+/* Algorudix owner section */
+.owner-section{background:#f6f5fd;overflow:hidden}
+.owner-layout{display:grid;grid-template-columns:1.05fr .95fr;gap:90px;align-items:center}
+.owner-copy>p:not(.section-kicker){max-width:480px;color:#676a79;font-size:17px;line-height:1.8;margin:23px 0 25px}
+.owner-card{position:relative;overflow:hidden;display:flex;align-items:center;flex-direction:column;text-align:center;min-height:330px;justify-content:center;padding:38px;background:linear-gradient(145deg,#20202e,#29243f);border:1px solid #403a59;border-radius:20px;box-shadow:0 24px 60px #39305820;color:#fff}
+.owner-card:before,.owner-card:after{content:'';position:absolute;border:1px solid #ffffff0e;border-radius:50%;pointer-events:none}
+.owner-card:before{width:320px;height:320px;right:-130px;top:-160px}
+.owner-card:after{width:220px;height:220px;left:-110px;bottom:-120px}
+.owner-mark{width:96px;height:96px;flex:0 0 96px;overflow:hidden;border-radius:50%;background:white;display:grid;place-items:center;box-shadow:0 9px 30px #0003}
+.owner-mark img{width:96px;height:96px;max-width:none;object-fit:cover;transform:scale(1.58)}
+.owner-label{font-size:11px;letter-spacing:1.4px;font-weight:800;color:#a69efa;margin:22px 0 5px}
+.owner-card h3{font-size:25px;line-height:1.2;margin:0;letter-spacing:-.5px}
+.owner-card .owner-description{font-size:14px;color:#c2c1d0;margin:8px 0 14px}
+.owner-card>a{font-size:14px;color:#91e7d1;text-decoration:underline;text-underline-offset:4px;position:relative;z-index:1}
+.footer-inner>div{flex-wrap:wrap}
+@media(max-width:700px){.owner-layout{grid-template-columns:1fr;gap:28px}.owner-copy>p:not(.section-kicker){font-size:15px}.owner-card{min-height:290px;padding:30px}.owner-mark,.owner-mark img{width:82px;height:82px}.owner-mark{flex-basis:82px}}
+
+/* Motion is decorative: all content remains available with reduced motion. */
+@media(prefers-reduced-motion:no-preference){
+  .hero-copy{animation:hero-copy-in .7s cubic-bezier(.2,.7,.2,1) both}
+  .app-window{animation:hero-float 7s ease-in-out infinite}
+  .floating-note{animation:note-float 5.5s ease-in-out infinite}
+  .art-orbit-one{animation:orbit-pulse 7s ease-in-out infinite}
+  .art-orbit-two{animation:orbit-pulse 7s ease-in-out -3.5s infinite}
+  .queue-badge.working{animation:status-glow 3s ease-in-out infinite}
+  .step-card,.feature,.owner-card{transition:transform .25s ease,box-shadow .25s ease}
+  .step-card:hover,.feature:not(.feature-large):hover{transform:translateY(-4px);box-shadow:0 16px 32px #2d255b15}
+  .reveal-on-scroll{opacity:0;transform:translateY(20px);transition:opacity .65s ease var(--reveal-delay,0ms),transform .65s cubic-bezier(.2,.7,.2,1) var(--reveal-delay,0ms)}
+  .reveal-on-scroll.is-visible{opacity:1;transform:none}
+  @media(max-width:700px){.app-window{animation-name:hero-float-mobile}}
+}
+@keyframes hero-copy-in{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+@keyframes hero-float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-9px) rotate(-2deg)}}
+@keyframes hero-float-mobile{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-7px) rotate(-1deg)}}
+@keyframes note-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes orbit-pulse{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.035)}}
+@keyframes status-glow{0%,100%{box-shadow:0 0 0 0 #586be000}50%{box-shadow:0 0 0 4px #586be01a}}
+@media(prefers-reduced-motion:reduce){.reveal-on-scroll{opacity:1!important;transform:none!important;transition:none!important}}

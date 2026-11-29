@@ -12,6 +12,24 @@
   nav.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
   document.addEventListener('keydown', event => { if (event.key === 'Escape') setMenu(false); });
 
+  // Reveal below-the-fold sections only when motion is requested and supported.
+  // Without JavaScript or IntersectionObserver the content stays visible.
+  if (window.matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries, observed) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        observed.unobserve(entry.target);
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -24px 0px' });
+    document.querySelectorAll('.demo-wrap, .overview-image, .step-card, .feature, .video-frame, .owner-copy, .owner-card').forEach((element, index) => {
+      if (element.getBoundingClientRect().top <= window.innerHeight) return;
+      element.classList.add('reveal-on-scroll');
+      element.style.setProperty('--reveal-delay', `${(index % 3) * 70}ms`);
+      observer.observe(element);
+    });
+  }
+
   function parseCSV(raw) {
     const rows = []; let row = [], field = '', quoted = false, closed = false;
     raw = raw.replace(/^\uFEFF/, '');

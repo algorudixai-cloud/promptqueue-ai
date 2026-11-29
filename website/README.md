@@ -1,6 +1,6 @@
 # BulkPromptQueue AI website
 
-This buildless website lives in `dist/`. The current public Chrome Web Store release is PromptQueue AI 3.1.6. BulkPromptQueue AI 3.1.7 is the next release and must be approved before it is public. It includes FAQs, a support-message builder and a product video. The support builder copies text locally; it does not submit a request. No extension source is changed by this site.
+This buildless website lives in `dist/`. The current public Chrome Web Store release is PromptQueue AI 3.1.6. BulkPromptQueue AI 3.1.7 is the next release and must be approved before it is public. It includes FAQs, a support-message builder, a product video, accessible motion effects, and a section about Algorudix as the developer and owner. The support builder copies text locally; it does not submit a request. No extension source is changed by this site.
 
 ## Set the Chrome Web Store and support links
 

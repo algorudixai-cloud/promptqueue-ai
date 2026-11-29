@@ -59,7 +59,7 @@ TO ADD THE VIDEO:
 The video and manual demonstrate version 3.1.6. Version {version} retains
 the same workflow; the video's responses are simulated for the demonstration.
 
-Website: https://promptqueue-ai-316.epiccherry16.chatgpt.site/
+Website: https://bulkpromptqueue-ai-316.epiccherry16.chatgpt.site/
 Support: algorudixai@gmail.com
 '''
 

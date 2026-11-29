@@ -11,7 +11,7 @@ package must be submitted and approved before it replaces the public release.
 
 ## Links
 
-- [Project website](https://promptqueue-ai-316.epiccherry16.chatgpt.site/)
+- [Project website](https://bulkpromptqueue-ai-316.epiccherry16.chatgpt.site/)
 - [Chrome Web Store listing](https://chromewebstore.google.com/detail/flow-batch-studio/ghflheicilkbiifaidnfcpiijdmgfekd)
 - [Privacy policy](https://algorudixai-cloud.github.io/flow-batch-studio-privacy/)
 - Support: algorudixai@gmail.com
